@@ -1,0 +1,603 @@
+/* =================================
+   DARK MODE FOR YOUR ORIGINAL LIGHT MODE CSS
+   ================================= */
+
+/* Body & Wrapper */
+body.dark-mode {
+    background-color: #1e1e2f;
+    color: #e0e0e0;
+}
+
+body.dark-mode #wrapper,
+body.dark-mode #wrapper #content-wrapper {
+    background-color: #1e1e2f;
+}
+
+/* Sidebar */
+body.dark-mode #accordionSidebar {
+    background-color: #1a1a1a !important;
+}
+
+body.dark-mode #accordionSidebar .nav-item .nav-link {
+    color: #cfcfcf !important;
+}
+
+body.dark-mode #accordionSidebar .nav-item .nav-link:hover {
+    color: #ffffff !important;
+    background-color: #333333 !important;
+}
+
+body.dark-mode #accordionSidebar .sidebar-brand {
+    color: #ffffff !important;
+}
+
+body.dark-mode .sidebar-divider {
+    border-color: #444458 !important;
+}
+
+/* Topbar */
+body.dark-mode .topbar {
+    background-color: #2b2b3a !important;
+    border-bottom: 1px solid #444458;
+}
+
+body.dark-mode .topbar .navbar-nav .nav-link,
+body.dark-mode .topbar .navbar-nav .btn {
+    color: #ffffff !important;
+}
+
+/* Cards & Dashboard */
+body.dark-mode .card,
+body.dark-mode .dashboard-card {
+    background-color: #2b2b3a;
+    border: 1px solid #444458;
+    color: #ffffff;
+}
+
+body.dark-mode .card-header {
+    background-color: #2e2e42;
+    border-bottom: 1px solid #444458;
+    color: #ffffff;
+}
+
+/* Buttons */
+body.dark-mode .btn-primary {
+    background-color: #4e73df;
+    border-color: #3a60c6;
+    color: #fff;
+}
+
+body.dark-mode .btn-primary:hover {
+    background-color: #3a60c6;
+    border-color: #2e4fa6;
+}
+
+body.dark-mode .btn-outline-secondary {
+    border-color: #555;
+    color: #e0e0e0;
+}
+
+body.dark-mode .btn-outline-secondary:hover {
+    background-color: #4e4e60;
+    color: #fff;
+}
+
+/* Alerts */
+body.dark-mode .alert {
+    background-color: #33334d;
+    border-color: #444458;
+    color: #fff;
+}
+
+/* Tables */
+body.dark-mode table {
+    color: #e0e0e0;
+}
+
+body.dark-mode th,
+body.dark-mode td {
+    border-color: #444458;
+}
+
+/* List Groups */
+body.dark-mode .list-group-item {
+    background-color: #2b2b3a;
+    border-color: #444458;
+    color: #e0e0e0;
+}
+
+body.dark-mode .list-group-item.active {
+    background-color: #4e73df;
+    border-color: #4e73df;
+    color: #fff;
+}
+
+/* Breadcrumbs */
+body.dark-mode .breadcrumb {
+    background-color: #2b2b3a;
+    color: #ccc;
+}
+
+/* =========================
+   FOOTER (Updated)
+   ========================= */
+body.dark-mode .sticky-footer {
+    background-color: #2b2b3a; /* dark background */
+    color: #e0e0e0;           /* light text */
+    border-top: 1px solid #444458; /* top border for separation */
+}
+
+body.dark-mode .sticky-footer .copyright {
+    color: #e0e0e0; /* footer text color */
+}
+
+/* =========================
+   .bg-white override for dark mode
+   ========================= */
+body.dark-mode .bg-white {
+    background-color: #2b2b3a !important;
+    color: #e0e0e0 !important;
+}
+
+/* Scrollbar */
+body.dark-mode ::-webkit-scrollbar {
+    width: 8px;
+}
+body.dark-mode ::-webkit-scrollbar-thumb {
+    background-color: #4e4e60;
+    border-radius: 4px;
+}
+
+/* Charts */
+body.dark-mode .chart-area,
+body.dark-mode .chart-pie {
+    background-color: #2b2b3a;
+}
+
+/* Inputs & Search Bars */
+body.dark-mode .form-control,
+body.dark-mode .input-group .form-control {
+    background-color: #2b2b3a;
+    color: #e0e0e0;
+    border: 1px solid #444458;
+}
+
+body.dark-mode .input-group .btn {
+    background-color: #4e73df;
+    border-color: #3a60c6;
+    color: #fff;
+}
+
+body.dark-mode .input-group .btn:hover {
+    background-color: #3a60c6;
+}
+
+/* Hover effects */
+body.dark-mode .dashboard-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Links */
+body.dark-mode a {
+    color: #4e73df;
+}
+body.dark-mode a:hover {
+    color: #2e59d9;
+}
+
+/* form */
+body.dark-mode form{
+    background-color: #1a1a1a;
+}
+
+body.dark-mode .form-body{
+    background-color: #1a1a1a;
+}
+/* ===== Navbar Alignment Fix ===== */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1.5rem;
+  background-color: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Welcome text */
+.navbar h4 {
+  margin: 0;
+  color: #4e73df;
+  font-weight: 600;
+}
+
+/* Search form alignment */
+.navbar .navbar-search {
+  max-width: 300px;
+  width: 100%;
+}
+
+.navbar .input-group input {
+  font-size: 0.875rem;
+}
+
+/* Theme + Language + User section */
+.navbar-nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Dark mode button */
+#themeToggle {
+  border-color: #d1d3e2;
+  color: #5a5c69;
+  transition: 0.2s;
+}
+#themeToggle:hover {
+  background-color: #f8f9fc;
+}
+
+/* Language buttons */
+.nav-item.d-flex a {
+  margin-left: 5px;
+  padding: 4px 10px;
+  font-size: 0.85rem;
+}
+
+/* User dropdown */
+.nav-item .nav-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Profile image */
+.img-profile {
+  width: 35px;
+  height: 35px;
+  border: 2px solid #ddd;
+}
+
+/* ======== Dark Mode: Table Head Fix ======== */
+body.dark-mode thead,
+body.dark-mode .table-light {
+    background-color: #2e2e42 !important; /* dark header background */
+    color: #e0e0e0 !important;            /* light text */
+    border-color: #444458 !important;     /* matching border */
+}
+/* ======== Dark Mode: Card Header Fix ======== */
+body.dark-mode .card-header,
+body.dark-mode .bg-light {
+    background-color: #2b2b3a !important; /* dark background */
+    color: #e0e0e0 !important;            /* light text */
+    border-color: #444458 !important;     /* subtle dark border */
+}
+
+/* Optional: Dark mode form controls inside headers */
+body.dark-mode .card-header .form-control {
+    background-color: #2e2e42;
+    border: 1px solid #444458;
+    color: #e0e0e0;
+}
+
+body.dark-mode .card-header .form-control::placeholder {
+    color: #aaa;
+}
+
+/* Optional: Dark mode buttons inside header */
+body.dark-mode .card-header .btn-primary {
+    background-color: #4e73df;
+    border-color: #3a60c6;
+    color: #fff;
+}
+body.dark-mode .card-header .btn-primary:hover {
+    background-color: #3a60c6;
+}
+/* =========================================
+   DARK MODE — Edit Timetable Form Styling
+   ========================================= */
+
+/* Main container */
+body.dark-mode .form-container {
+    background-color: #1a1a1a !important;
+    border: 1px solid #333 !important;
+    color: #e0e0e0 !important;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* Header */
+body.dark-mode .form-header {
+    background-color: #2e2e42 !important;
+    color: #ffffff !important;
+    border-bottom: 1px solid #444458;
+}
+
+/* Labels */
+body.dark-mode label {
+    color: #ddd !important;
+}
+
+/* Form inputs & selects */
+body.dark-mode .form-control {
+    background-color: #2b2b3a !important;
+    border: 1px solid #444458 !important;
+    color: #e0e0e0 !important;
+}
+
+body.dark-mode .form-control::placeholder {
+    color: #aaa !important;
+}
+
+/* Buttons */
+body.dark-mode .btn-primary {
+    background-color: #4e73df !important;
+    border-color: #3a60c6 !important;
+    color: #fff !important;
+}
+
+body.dark-mode .btn-primary:hover {
+    background-color: #3a60c6 !important;
+    border-color: #2e4fa6 !important;
+}
+
+body.dark-mode .btn-secondary {
+    background-color: #444458 !important;
+    border-color: #444458 !important;
+    color: #e0e0e0 !important;
+}
+
+body.dark-mode .btn-secondary:hover {
+    background-color: #55556a !important;
+}
+
+/* Alert message */
+body.dark-mode .alert-success {
+    background-color: #2e2e42 !important;
+    border-color: #444458 !important;
+    color: #90ee90 !important;
+}
+
+/* Input focus outline */
+body.dark-mode .form-control:focus {
+    border-color: #4e73df !important;
+    box-shadow: 0 0 0 0.2rem rgba(78, 115, 223, 0.25);
+}
+/* ================= DARK MODE: Filter Form ================= */
+body.dark-mode form .form-label {
+    color: #e0e0e0 !important; /* light label text */
+}
+
+/* Inputs and dropdowns */
+body.dark-mode form .form-select,
+body.dark-mode form .form-control {
+    background-color: #2e2e42 !important;
+    color: #f1f1f1 !important;
+    border: 1px solid #444458 !important;
+}
+
+/* Placeholder and option text */
+body.dark-mode form .form-select option,
+body.dark-mode form .form-control::placeholder {
+    color: #ccc !important;
+}
+
+/* Buttons */
+body.dark-mode form .btn-primary {
+    background-color: #4e73df !important;
+    border-color: #3a60c6 !important;
+    color: #fff !important;
+}
+
+body.dark-mode form .btn-primary:hover {
+    background-color: #3a60c6 !important;
+}
+
+/* Adjust spacing and background */
+body.dark-mode form.row {
+    background-color: #1e1e2f;
+    border-radius: 6px;
+    padding: 15px;
+}
+/* ================= DARK MODE: Card Footer ================= */
+body.dark-mode .card-footer {
+    background-color: #2b2b3a !important;  /* dark gray background */
+    border-top: 1px solid #444458 !important;
+    color: #e0e0e0 !important;
+}
+
+/* Button styling inside footer */
+body.dark-mode .card-footer .btn-primary {
+    background-color: #4e73df !important;
+    border-color: #3a60c6 !important;
+    color: #fff !important;
+}
+
+body.dark-mode .card-footer .btn-primary:hover {
+    background-color: #3a60c6 !important;
+}
+
+/* Optional: for other buttons if present */
+body.dark-mode .card-footer .btn-secondary,
+body.dark-mode .card-footer .btn-light {
+    background-color: #3a3a4f !important;
+    color: #e0e0e0 !important;
+    border-color: #555 !important;
+}
+/* ===================== DARK MODE: Teacher Attendance Report ===================== */
+body.dark-mode {
+    background-color: #1c1c28 !important;
+    color: #e4e4e7 !important;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Form Container */
+body.dark-mode form {
+    background-color: #252533 !important;
+    border: 1px solid #33344a !important;
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+/* Labels and Inputs */
+body.dark-mode label {
+    color: #dcdcdc !important;
+}
+
+body.dark-mode .form-control,
+body.dark-mode .form-select {
+    background-color: #2d2d3d !important;
+    color: #f5f5f5 !important;
+    border: 1px solid #3e3e52 !important;
+}
+
+body.dark-mode .form-control:focus,
+body.dark-mode .form-select:focus {
+    border-color: #4e73df !important;
+    background-color: #32324a !important;
+    color: #fff !important;
+}
+
+/* Filter Button */
+body.dark-mode .btn-primary {
+    background-color: #4e73df !important;
+    border: none !important;
+    color: #fff !important;
+}
+
+body.dark-mode .btn-primary:hover {
+    background-color: #3a5edb !important;
+}
+
+/* ===================== TABLE STYLING ===================== */
+body.dark-mode .table-wrapper {
+    background-color: #232334 !important;
+    border: 1px solid #33344a !important;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+body.dark-mode table {
+    color: #e4e4e7 !important;
+    background-color: #1f1f2f !important;
+}
+
+body.dark-mode thead {
+    background-color: #2e2e45 !important;
+    color: #f1f1f1 !important;
+    border-bottom: 1px solid #44445e !important;
+}
+
+body.dark-mode th,
+body.dark-mode td {
+    border-color: #3a3a4f !important;
+}
+
+body.dark-mode tbody tr:nth-child(even) {
+    background-color: #24243a !important;
+}
+
+body.dark-mode tbody tr:hover {
+    background-color: #2f2f4a !important;
+}
+
+/* Detail tables inside rows */
+body.dark-mode .teacher-detail {
+    background-color: #2b2b40 !important;
+    color: #ddd !important;
+}
+
+body.dark-mode .teacher-detail thead {
+    background-color: #3a3a55 !important;
+}
+
+/* Badges */
+body.dark-mode .badge.bg-success {
+    background-color: #198754 !important;
+}
+
+body.dark-mode .badge.bg-danger {
+    background-color: #dc3545 !important;
+}
+
+body.dark-mode .badge.bg-warning {
+    background-color: #ffc107 !important;
+    color: #000 !important;
+}
+
+/* No data message */
+body.dark-mode .text-center {
+    color: #b0b0b8 !important;
+}
+/* ===================== DARK MODE: Filter Row ===================== */
+body.dark-mode .row.g-3 {
+    background-color: #252533 !important;
+    border: 1px solid #33344a !important;
+    border-radius: 8px;
+    padding: 20px !important;
+    margin-top: 20px !important;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+/* Labels */
+body.dark-mode label {
+    color: #dcdcdc !important;
+    font-weight: 500;
+}
+
+/* Select & Input fields */
+body.dark-mode .form-control,
+body.dark-mode select.form-control {
+    background-color: #2d2d3d !important;
+    color: #f5f5f5 !important;
+    border: 1px solid #3e3e52 !important;
+    border-radius: 5px;
+}
+
+body.dark-mode .form-control:focus {
+    border-color: #4e73df !important;
+    background-color: #32324a !important;
+    color: #fff !important;
+    box-shadow: 0 0 5px rgba(78, 115, 223, 0.5);
+}
+
+/* Button */
+body.dark-mode .btn-primary {
+    background-color: #4e73df !important;
+    border: none !important;
+    color: #fff !important;
+    font-weight: 500;
+}
+
+body.dark-mode .btn-primary:hover {
+    background-color: #3a5edb !important;
+}
+
+/* Optional: icon spacing inside button */
+body.dark-mode .btn-primary i {
+    margin-right: 6px;
+}
+
+/* Adjust borders between columns for a clean look */
+body.dark-mode .col-md-3 {
+    border-right: 1px solid #2e2e3e;
+}
+
+body.dark-mode .col-md-3:last-child {
+    border-right: none;
+}
+/* Sidebar collapse inner items in dark mode */
+body.dark-mode #accordionSidebar .collapse-inner {
+    background-color: #1f1f2f !important; /* slightly lighter than sidebar */
+}
+
+body.dark-mode #accordionSidebar .collapse-inner .collapse-item {
+    color: #e0e0e0 !important; /* light text */
+    padding-left: 1.5rem;       /* optional, for indentation */
+}
+
+body.dark-mode #accordionSidebar .collapse-inner .collapse-item:hover {
+    color: #ffffff !important;
+    background-color: #33334d !important; /* hover effect */
+}
